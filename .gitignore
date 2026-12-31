@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+
+# Frontend build and Vite output
+dist/
+.vite/
+*.tsbuildinfo
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Backend generated data
+backend/data/
+backend/uploads/
+backend/jobs/
+
+# Model weights and large generated artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# Uploaded and generated videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+logs/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
